@@ -78,13 +78,13 @@
 <div class="container">
 <h1>TAS-V2 – Test di Attenzione Sostenuta Visiva (Doppio Target)</h1>
 <p class="subtitle">
-  Target: △ triangoli grandi vuoti &nbsp;&nbsp; e &nbsp;&nbsp; ■ quadrati piccoli pieni
+  Target: △ triangoli grandi vuoti &nbsp;&nbsp; e &nbsp;&nbsp; ■ quadrati grandi pieni
 </p>
 
 <section id="intro">
   <p>
     Quando il test inizierà, vedrai una riga di simboli alla volta (griglia 6×6).<br>
-    Il tuo compito è <strong>cliccare tutti i triangoli grandi vuoti (△) e tutti i quadrati piccoli pieni (■)</strong>.
+    Il tuo compito è <strong>cliccare tutti i triangoli grandi vuoti (△) e tutti i quadrati grandi pieni (■)</strong>.
   </p>
   <p>
     Ogni riga rimane visibile per <strong>20 secondi</strong> e passa automaticamente alla successiva.
@@ -206,7 +206,7 @@ function startPractice() {
   phase = "practice";
   currentRowIndex = -1;
 
-  message.textContent = "Riga di prova – clicca tutti i triangoli grandi vuoti (△) e tutti i quadrati piccoli pieni (■).";
+  message.textContent = "Riga di prova – clicca tutti i triangoli grandi vuoti (△) e tutti i quadrati grandi pieni (■).";
   rowLabel.textContent = "Riga di prova";
 
   renderRow(practiceRow, false);
@@ -229,7 +229,7 @@ function startTest() {
   phase = "test";
   clickedSets = [];
   currentRowIndex = 0;
-  message.textContent = "Test – clicca tutti i triangoli grandi vuoti (△) e tutti i quadrati piccoli pieni (■) in ogni riga.";
+  message.textContent = "Test – clicca tutti i triangoli grandi vuoti (△) e tutti i quadrati grandi pieni (■) in ogni riga.";
 
   startRow();
 }
